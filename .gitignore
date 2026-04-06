@@ -1,1 +1,5 @@
 .DS_Store
+
+# Julius_Custom additions
+Julius_Custom/Plates/STL/*.stl
+Julius_Custom/Haptic_Gripper/STL/*.stl
